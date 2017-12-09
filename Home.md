@@ -10,3 +10,7 @@ Welcome to the KinaKipaWeb wiki!
 Новость:
 TODO
 
+Все кинопоказы:
+
+![Страница всех кинопоказов](https://i.imgur.com/qfPM4j9.png)
+

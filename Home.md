@@ -8,6 +8,7 @@ Welcome to the KinaKipaWeb wiki!
 ![Страница фильма макет](https://i.imgur.com/bBFs9TE.png)
 
 Новость:
+
 TODO
 
 Все кинопоказы:
